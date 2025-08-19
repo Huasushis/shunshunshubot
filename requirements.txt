@@ -1,0 +1,16 @@
+harvesttext==0.8.2.1
+jieba_fast==0.53
+numpy==1.21.6
+opencv_contrib_python==4.6.0.66
+opencv_python==4.6.0.66
+opencv_python_headless==4.9.0.80
+paddleocr==2.7.0.2
+paddleocr.egg==info
+Pillow==9.5.0
+Pillow==10.3.0
+pyocr==0.8.5
+regex==2024.4.16
+Requests==2.32.3
+revTongYi==0.1.2.1
+scikit_learn==1.0.2
+similarities==1.1.7
