@@ -1,5 +1,7 @@
 # 顺顺鼠 bot
 
+> 该版本顺顺鼠bot于 2026年7月20日 上午9:30🕤分整发出最后一条消息。之后由于通义千问网页更新加之RevTongyi作者跑路导致彻底失效。虽然代码中存在着遗留代码可以让其轻松复活。不过我不打算让其复活了。欢迎关注Dolly喵~ [https://github.com/Huasushis/Dolly](https://github.com/Huasushis/Dolly)，支持新的agent框架
+
 qq群聊天大模型机器人! [Quick-Cards-Battle](https://github.com/Huasushis/Quick-Cards-Battle) 和 [Werewolf](https://github.com/Huasushis/Werewolf) 项目都有用到本项目的内容，欢迎 star 喵，谢谢喵。
 
 本项目经过了较长的开发周期，陆陆续续增添了许多功能，由于并没有太多项目管理经验，导致功能杂糅，代码混乱，较难维护，请见谅。以后可能会进行重构，推出新的框架。
